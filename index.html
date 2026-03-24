@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiddo | Xây Dựng Thế Giới Sáng Tạo Cho Bé</title>
+    <meta name="description" content="Thương hiệu đồ chơi giáo dục thông minh và đồ chơi lắp ghép cao cấp dành cho trẻ em từ 1 đến 12 tuổi. Sáng tạo, an toàn, kích thích tư duy logic.">
+    
+    <!-- Google Fonts: Sigmar One (Heading vui nhộn), Paytone One (Subheading), Montserrat (Body hiện đại dễ đọc) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Paytone+One&family=Sigmar+One&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">KIDDO</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">Về Chúng Mình</a></li>
+                <li><a href="#products" class="nav-link">Bộ Sưu Tập</a></li>
+                <li><a href="#features" class="nav-link">An Toàn & Chất Lượng</a></li>
+                <li><a href="#testimonials" class="nav-link">Bố Mẹ Đánh Giá</a></li>
+            </ul>
+            <a href="#cta" class="btn btn-primary nav-btn">Nào, Cùng Chơi!</a>
+            <button class="menu-toggle" aria-label="Menu" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <section class="hero" id="home">
+        <!-- Floating shapes background container -->
+        <div id="floating-shapes-container"></div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Vì một tương lai tài năng 🌟</span>
+                <h1 class="hero-title">Xây Dựng Sân Chơi<br><span class="highlight">Sáng Tạo Cho Bé</span></h1>
+                <p class="hero-desc">Đồ chơi giáo dục cao cấp thiết kế bởi chuyên gia, giúp con bạn phát triển tư duy logic và kỹ năng qua mỗi giờ vui đùa.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn btn-primary btn-large">Khám Phá Đồ Chơi</a>
+                    <a href="#about" class="btn btn-outline btn-large">Tìm Hiểu Thêm</a>
+                </div>
+            </div>
+            <!-- Empty column for graphic / interactive elements -->
+            <div class="hero-graphic">
+                <div class="hero-image-wrapper">
+                    <!-- Placeholder cho hình khối đồ chơi Hero sẽ được add bằng CSS/Hình ảnh tĩnh -->
+                    <div class="castle-mockup">
+                        <div class="castle-block triangle"></div>
+                        <div class="castle-block square-1"></div>
+                        <div class="castle-block square-2"></div>
+                        <div class="castle-block arch"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Curved Transition -->
+        <div class="wave-transition hero-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,120.2,192.39,103.57,238.16,91.13,281.42,72.76,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Người Bạn Đồng Hành Của Trẻ</h2>
+                <div class="divider"></div>
+                <p>Kiddo không cầu kỳ hay xa cách, chúng mình là "cạ cứng" luôn sẵn sàng bày trò vui, cùng bé khám phá những chuyến phiêu lưu kỳ thú ngay tại căn phòng nhỏ.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card safe">
+                    <div class="about-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Siêu An Toàn</h3>
+                    <p>100% không độc hại, mọi góc cạnh đều được bo tròn mềm mại vì sự an toàn của bé.</p>
+                </div>
+                <div class="about-card creative">
+                    <div class="about-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>Bật Mở Sáng Tạo</h3>
+                    <p>Không chỉ là đồ chơi, mỗi sản phẩm giúp trẻ giải phóng sức sáng tạo và tư duy logic.</p>
+                </div>
+                <div class="about-card friendly">
+                    <div class="about-icon"><i class="fa-solid fa-face-smile"></i></div>
+                    <h3>Gần Gũi Nhất</h3>
+                    <p>Ngôn ngữ của trẻ thơ, thấu hiểu trò nghịch ngợm. Nào, mình cùng chơi nhé!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Products Section -->
+    <section class="products section bg-light" id="products">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Bộ Sưu Tập Đồ Chơi</h2>
+                <div class="divider"></div>
+                <p>Khám phá thế giới trò chơi thông minh được thiết kế riêng cho từng giai đoạn phát triển của trẻ.</p>
+            </div>
+
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="u1">Dưới 1 tuổi</button>
+                <button class="filter-btn" data-filter="u3">1 - 3 tuổi</button>
+                <button class="filter-btn" data-filter="u6">3 - 6 tuổi</button>
+                <button class="filter-btn" data-filter="u12">Trên 6 tuổi</button>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="u1">
+                    <div class="product-img">
+                        <div class="img-placeholder bg-orange"><i class="fa-solid fa-bowling-ball"></i></div>
+                        <span class="product-age">Dưới 1 tuổi</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bóng Thông Minh</h3>
+                        <p>Kích thích giác quan và vận động cơ bản.</p>
+                        <div class="product-price">79.000đ</div>
+                        <button class="btn btn-primary btn-sm w-100">Chọn mua</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-category="u3">
+                    <div class="product-img">
+                        <div class="img-placeholder bg-fuchsia"><i class="fa-solid fa-cubes-stacked"></i></div>
+                        <span class="product-age">1 - 3 tuổi</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Hộp Xếp Hình</h3>
+                        <p>Phát triển tư duy khám phá & bắt chước.</p>
+                        <div class="product-price">199.000đ</div>
+                        <button class="btn btn-primary btn-sm w-100">Chọn mua</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-category="u6">
+                    <div class="product-img">
+                        <div class="img-placeholder bg-lemon"><i class="fa-solid fa-shapes"></i></div>
+                        <span class="product-age">3 - 6 tuổi</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Các Khối Xây Dựng</h3>
+                        <p>Giai đoạn học hỏi và sáng tạo tự do.</p>
+                        <div class="product-price">299.000đ</div>
+                        <button class="btn btn-primary btn-sm w-100">Chọn mua</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-category="u12">
+                    <div class="product-img">
+                        <div class="img-placeholder bg-sky"><i class="fa-solid fa-microchip"></i></div>
+                        <span class="product-age">Trên 6 tuổi</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bộ Dụng Cụ STEM</h3>
+                        <p>Rèn luyện tư duy logic & kỹ năng lập trình.</p>
+                        <div class="product-price">499.000đ</div>
+                        <button class="btn btn-primary btn-sm w-100">Chọn mua</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CTA Section -->
+    <section class="cta section" id="cta">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Cùng Con Khám Phá Thế Giới</h2>
+                <p>Đăng ký email để nhận cẩm nang chọn đồ chơi miễn phí và mã giảm giá 10% cho đơn hàng đầu tiên!</p>
+                <form class="cta-form" id="newsletter-form">
+                    <div class="input-group">
+                        <input type="email" id="email-input" placeholder="Nhập email của bố mẹ..." required>
+                        <button type="submit" class="btn btn-primary">Nhận Quà Ngay</button>
+                    </div>
+                    <div class="form-message" id="form-msg"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">KIDDO</a>
+                    <p>Sứ mệnh "Xây dựng thế giới sáng tạo cho bé", giúp trẻ phát triên tư duy và kỹ năng thông qua vui chơi.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kiddo. Designed by Friday & Vibe Coding Tech.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
